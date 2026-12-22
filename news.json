@@ -364,6 +364,17 @@
       "title_en": "🎉 Congratulations to Zongwu Wang on his selection for the 2026 Shanghai “Super Postdoc” Incentive Program!",
       "note_zh": "",
       "note_en": ""
+    },
+    {
+      "date": "2026-12-12",
+      "type": "award",
+      "title_zh": "🎉 祝贺李皓民等的论文《FALCON: Exploring Asynchronous Acceleration for Large Language Model Training on Heterogeneous GPU-CPU Systems》获 NPC 2026 最佳学生论文奖",
+      "title_en": "🎉 Haomin Li and co-authors received the NPC 2026 Best Student Paper Award for “FALCON: Exploring Asynchronous Acceleration for Large Language Model Training on Heterogeneous GPU-CPU Systems”",
+      "note_zh": "",
+      "note_en": "",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-46905-2_64",
+      "link_label_zh": "论文",
+      "link_label_en": "Paper"
     }
   ]
 }
